@@ -1,0 +1,106 @@
+body{
+    background-color: black;
+    padding: 20px;
+    font-family: Arial;
+    color: white;
+}
+
+/* 7A */
+.img-rounded{
+    width: 200px;
+    border-radius: 15px;
+}
+
+/* 7B */
+.img-square{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* 7C */
+.img-circle{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 100px;
+}
+
+/* 7D */
+.search-box{
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid gray;
+    width: 200px;
+}
+
+/* 7E */
+.google-box{
+    width: 500px;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+
+    box-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+/* 7F */
+.linkedin{
+    width: 350px;
+    background-color: white;
+    color: black;
+    padding: 20px;
+}
+
+.linkedin-input{
+    width: 100%;
+    padding: 10px;
+}
+
+.policy{
+    color: gray;
+    font-size: 14px;
+}
+
+.linkedin-btn{
+    width: 100%;
+    padding: 12px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 30px;
+}
+
+/* 7G */
+.twitter-box{
+    width: 500px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.profile{
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+    object-fit: cover;
+
+    vertical-align: middle;
+}
+
+.twitter-input{
+    border: none;
+    font-size: 18px;
+
+    vertical-align: middle;
+}
+
+.tweet-btn{
+    background-color: #1DA1F2;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+
+    vertical-align: middle;
+}

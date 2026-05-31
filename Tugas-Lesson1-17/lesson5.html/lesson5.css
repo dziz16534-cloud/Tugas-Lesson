@@ -1,0 +1,153 @@
+body{
+    background-color: black;
+    padding: 20px;
+}
+
+/* BOX */
+.box{
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    width: fit-content;
+}
+
+/* 5A */
+.tahoma{
+    font-family: Tahoma;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+/* 5B */
+.arial-box{
+    font-family: Arial;
+}
+
+.deal{
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.sales{
+    color: red;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+/* 5C */
+.course{
+    font-family: Verdana;
+    width: 350px;
+}
+
+.course h2{
+    margin-bottom: 0;
+}
+
+.level{
+    color: gray;
+    margin-top: 5px;
+}
+
+.desc{
+    line-height: 25px;
+}
+
+.course button{
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* 5D */
+.apple{
+    font-family: Arial;
+    text-align: center;
+    width: 500px;
+}
+
+.apple a{
+    color: blue;
+    text-decoration: none;
+}
+
+/* 5E */
+.macbook{
+    font-family: Arial;
+    text-align: center;
+    width: 500px;
+}
+
+.new{
+    color: orange;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.macbook h2{
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+
+.macbook h1{
+    font-size: 50px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.buy{
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* 5F */
+.stock{
+    font-family: Arial;
+}
+
+.price{
+    font-size: 40px;
+    margin-bottom: 0;
+}
+
+.usd{
+    font-size: 20px;
+    color: gray;
+}
+
+.green{
+    color: green;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.after{
+    color: gray;
+}
+
+.red{
+    color: red;
+}
+
+/* 5G */
+.tweet{
+    font-family: Arial;
+    width: 600px;
+    line-height: 30px;
+}
+
+.gray{
+    color: gray;
+}
+
+.blue{
+    color: blue;
+}

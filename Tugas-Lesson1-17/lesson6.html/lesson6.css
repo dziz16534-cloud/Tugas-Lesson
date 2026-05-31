@@ -1,0 +1,26 @@
+body{
+    background-color: black;
+    font-family: 'Montserrat', sans-serif;
+    padding: 30px;
+}
+
+.card{
+    background-color: white;
+    width: 500px;
+    padding: 30px;
+    text-align: center;
+}
+
+.card h1{
+    font-size: 60px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.card p{
+    font-size: 25px;
+}
+
+.underline{
+    text-decoration: underline;
+}

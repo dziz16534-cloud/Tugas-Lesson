@@ -1,0 +1,136 @@
+body{
+    background-color: black;
+
+    font-family: Arial;
+
+    padding: 20px;
+}
+
+/* ===================== */
+/* 11A */
+/* ===================== */
+
+.grid-11a{
+    display: grid;
+
+    grid-template-columns: 200px 75px;
+}
+
+.light-blue{
+    background-color: lightblue;
+
+    height: 50px;
+}
+
+.light-pink{
+    background-color: lightpink;
+
+    height: 50px;
+}
+
+/* ===================== */
+/* 11B */
+/* ===================== */
+
+.grid-11b{
+    display: grid;
+
+    grid-template-columns: 50px 1fr 75px;
+}
+
+/* ===================== */
+/* 11C */
+/* ===================== */
+
+.grid-11c{
+    display: grid;
+
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+
+    column-gap: 20px;
+
+    row-gap: 10px;
+}
+
+.pink-box{
+    background-color: lightpink;
+
+    height: 50px;
+}
+
+/* ===================== */
+/* 11D */
+/* ===================== */
+
+.profile-grid{
+    display: grid;
+
+    grid-template-columns: 200px 200px 200px;
+
+    column-gap: 20px;
+}
+
+.profile-card{
+    background-color: white;
+
+    box-shadow: 0 0 8px rgba(255,255,255,0.3);
+}
+
+.profile-image{
+    width: 200px;
+    height: 200px;
+
+    object-fit: cover;
+}
+
+.profile-info{
+    padding: 10px;
+}
+
+.profile-name{
+    font-size: 18px;
+
+    font-weight: bold;
+
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.mutual-friends-row{
+    display: grid;
+
+    grid-template-columns: 35px 1fr;
+
+    align-items: center;
+
+    margin-bottom: 10px;
+}
+
+.mutual-friend-image{
+    width: 28px;
+    height: 28px;
+
+    border-radius: 14px;
+
+    object-fit: cover;
+}
+
+.mutual-friends{
+    color: gray;
+
+    font-size: 14px;
+}
+
+.add-friend-button{
+    background-color: rgb(24,119,242);
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 16px;
+
+    border-radius: 4px;
+
+    cursor: pointer;
+}

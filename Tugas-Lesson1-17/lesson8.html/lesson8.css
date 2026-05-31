@@ -1,0 +1,135 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: Arial;
+    padding: 20px;
+}
+
+/* 8A */
+.block-input{
+    display: block;
+
+    padding: 10px;
+
+    margin-bottom: 10px;
+}
+
+/* 8B */
+.survey-text{
+    width: 300px;
+
+    display: inline-block;
+
+    vertical-align: middle;
+}
+
+button{
+    vertical-align: middle;
+}
+
+/* 8C */
+.google-logo{
+    width: 300px;
+
+    display: block;
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.google-search{
+    width: 500px;
+
+    display: block;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    box-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+/* 8D */
+.name-input{
+    width: 120px;
+
+    padding: 12px;
+
+    border-radius: 8px;
+
+    border: 1px solid gray;
+
+    margin-bottom: 10px;
+}
+
+.email-input{
+    width: 270px;
+
+    padding: 12px;
+
+    border-radius: 8px;
+
+    border: 1px solid gray;
+
+    display: block;
+
+    margin-bottom: 10px;
+}
+
+.signup-btn{
+    width: 300px;
+
+    padding: 12px;
+
+    background-color: blue;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+}
+
+/* 8E */
+.uber-input{
+    display: block;
+
+    width: 400px;
+
+    padding: 15px;
+
+    margin-bottom: 10px;
+
+    border: none;
+
+    background-color: rgb(240,240,240);
+}
+
+.request-btn{
+    background-color: black;
+
+    color: white;
+
+    border: none;
+
+    padding: 15px 20px;
+
+    margin-top: 20px;
+}
+
+.schedule-btn{
+    background-color: rgb(240,240,240);
+
+    border: none;
+
+    padding: 15px 20px;
+
+    margin-left: 10px;
+}

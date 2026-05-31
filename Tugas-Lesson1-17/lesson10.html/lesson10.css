@@ -1,0 +1,212 @@
+body{
+    background-color: black;
+    font-family: Arial;
+    padding: 20px;
+}
+
+/* ===================== */
+/* 10A & 10B */
+/* ===================== */
+
+.profile-row{
+    width: 420px;
+
+    margin-bottom: 15px;
+}
+
+.profile-picture{
+    width: 60px;
+    height: 60px;
+
+    border-radius: 30px;
+
+    object-fit: cover;
+
+    display: inline-block;
+
+    vertical-align: middle;
+}
+
+.profile-info{
+    width: 200px;
+
+    display: inline-block;
+
+    vertical-align: middle;
+
+    margin-left: 12px;
+}
+
+.name{
+    color: white;
+
+    font-weight: bold;
+
+    margin-top: 0;
+    margin-bottom: 4px;
+}
+
+.animal{
+    color: gray;
+
+    margin-top: 0;
+    margin-bottom: 4px;
+}
+
+.status{
+    color: gray;
+
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.follow-btn{
+    background-color: #4094f7;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 16px;
+
+    border-radius: 6px;
+
+    font-weight: bold;
+
+    vertical-align: middle;
+}
+
+/* ===================== */
+/* 10C */
+/* ===================== */
+
+.youtube-row{
+    width: 500px;
+
+    margin-bottom: 12px;
+}
+
+.thumbnail{
+    width: 220px;
+
+    height: 120px;
+
+    object-fit: cover;
+
+    display: inline-block;
+
+    vertical-align: top;
+}
+
+.video-info{
+    width: 250px;
+
+    display: inline-block;
+
+    vertical-align: top;
+
+    margin-left: 10px;
+}
+
+.video-title{
+    color: white;
+
+    font-weight: bold;
+
+    font-size: 15px;
+
+    line-height: 22px;
+
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.video-author{
+    color: gray;
+
+    margin-top: 0;
+    margin-bottom: 4px;
+}
+
+.video-stats{
+    color: gray;
+
+    margin-top: 0;
+}
+
+/* ===================== */
+/* 10D */
+/* ===================== */
+
+.card{
+    width: 200px;
+
+    background-color: white;
+
+    display: inline-block;
+
+    vertical-align: top;
+
+    margin-right: 15px;
+
+    box-shadow: 0 0 10px rgba(255,255,255,0.2);
+}
+
+.card-image{
+    width: 200px;
+    height: 200px;
+
+    object-fit: cover;
+}
+
+.card-info{
+    padding: 10px;
+}
+
+.card-name{
+    color: black;
+
+    font-weight: bold;
+
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.mutual-row{
+    margin-bottom: 12px;
+}
+
+.mutual-picture{
+    width: 28px;
+    height: 28px;
+
+    border-radius: 14px;
+
+    object-fit: cover;
+
+    vertical-align: middle;
+}
+
+.mutual-text{
+    display: inline-block;
+
+    vertical-align: middle;
+
+    color: gray;
+
+    font-size: 14px;
+
+    margin-left: 5px;
+}
+
+.add-btn{
+    background-color: #1877f2;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 16px;
+
+    border-radius: 4px;
+}
